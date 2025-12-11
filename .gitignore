@@ -1,0 +1,13 @@
+# ملفات ومجلدات Eclipse
+.classpath
+.project
+.settings/
+
+# مخرجات Maven
+target/
+
+# ملفات Visual Studio Code
+.vscode/
+
+# ملفات Visual Studio
+.vs/
